@@ -2,7 +2,7 @@
 
 「絮语 Xuyu」官方插件社区仓库。主题包、提示词包在这里提交，审核合并后自动进入插件市场。
 
-> 絮语主程序：[ya-chang/xuyu](https://github.com/ya-chang/xuyu)（v1.2.0 起更名为 Xuyu / 絮语）
+> 絮语主程序：[yac0v0/xuyu](https://github.com/yac0v0/xuyu)（v1.2.0 起更名为 Xuyu / 絮语）
 
 ## 这是什么
 
@@ -26,7 +26,7 @@ xuyu-plugins/
 ## 市场托管：LXI 主源 + GitHub 兜底
 
 - **主源（LXI）**：插件市场页 <https://xuyu.lxi.be/market.html>，清单 <https://xuyu.lxi.be/registry.json>，插件包 <https://xuyu.lxi.be/dist/*>。
-- **兜底（GitHub）**：<https://ya-chang.github.io/xuyu-plugins/>（Pages，冗余）与 `raw.githubusercontent.com/ya-chang/xuyu-plugins/main/*`。客户端拉取/下载失败或超时会按 LXI → raw → Pages 顺序自动静默降级，对用户透明。
+- **兜底（GitHub）**：<https://yac0v0.github.io/xuyu-plugins/>（Pages，冗余）与 `raw.githubusercontent.com/yac0v0/xuyu-plugins/main/*`。客户端拉取/下载失败或超时会按 LXI → raw → Pages 顺序自动静默降级，对用户透明。
 - 同步方式：`pwsh scripts/build-registry.ps1 -PublishLxi` 发布到 LXI；GitHub 侧由 CI 构建并提交 `dist/` 与 `registry.json`。两边 `registry.json` 内容一致。
 - 仓库与 Release 始终在 GitHub，LXI 只做站点托管与流量入口。
 

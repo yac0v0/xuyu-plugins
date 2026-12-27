@@ -166,7 +166,7 @@
       "type": "theme",
       "author": "絮语官方示例",
       "description": "暖橙晨光配色，柔和圆角气泡，更松弛的行距。",
-      "homepage": "https://github.com/ya-chang/xuyu-plugins/tree/main/plugins/sunrise-theme",
+      "homepage": "https://github.com/yac0v0/xuyu-plugins/tree/main/plugins/sunrise-theme",
       "downloadUrl": "https://xuyu.lxi.be/dist/sunrise-theme-1.0.0.xuyu-plugin",
       "image": "https://xuyu.lxi.be/previews/sunrise-theme.jpg",
       "preview": {

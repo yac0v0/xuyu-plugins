@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "author": "絮语官方示例",
   "description": "深空底色上的霓虹青与品红，带扫描线与能量脉冲。",
-  "homepage": "https://github.com/ya-chang/xuyu-plugins/tree/main/plugins/cyber-neon-theme",
+  "homepage": "https://github.com/yac0v0/xuyu-plugins/tree/main/plugins/cyber-neon-theme",
   "minAppVersion": "1.4.1",
   "entry": { "theme": "theme.json" },
   "permissions": []
