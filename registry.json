@@ -1,6 +1,6 @@
 {
   "name": "Xuyu 官方插件市场",
-  "updated": "2026-12-27T06:31:27Z",
+  "updated": "2026-12-31T13:46:02Z",
   "plugins": [
     {
       "id": "cloud-sprite-daily",
@@ -11,7 +11,7 @@
       "description": "白色小云朵精灵贴纸：开心/点赞/抱抱/晚安，标签随包分发、导入即用、可改。",
       "homepage": "",
       "downloadUrl": "https://xuyu.lxi.be/dist/cloud-sprite-daily-1.0.0.xuyu-plugin",
-      "sha256": "9667dee69d6bc84217b6a6429faf152c2a6db222e6173cd8e61a8ca55a46b179",
+      "sha256": "673535bf52f959549bc0ba8b01dfcf33f519bbca6c4d4c23b9957c806acf8cd1",
       "size": 1639081
     },
     {
@@ -23,7 +23,7 @@
       "description": "深空底色上的霓虹青与品红，带扫描线与能量脉冲。",
       "homepage": "https://github.com/yac0v0/xuyu-plugins/tree/main/plugins/cyber-neon-theme",
       "downloadUrl": "https://xuyu.lxi.be/dist/cyber-neon-theme-1.0.0.xuyu-plugin",
-      "sha256": "bc1bcc301092625733343cf14a41a921b6483817bd14fa5786a0b5f7536ee111",
+      "sha256": "d56ffed4e9ed81446ebc66e547472a0b57a0dc10e6de32bb179d1cc39b3f3f41",
       "size": 177330,
       "image": "https://xuyu.lxi.be/previews/cyber-neon-theme.jpg",
       "preview": {
@@ -67,7 +67,7 @@
       "description": "粉桃与薄荷的Q弹糖果色，气泡撞壁会晃，治愈系。",
       "homepage": "https://github.com/yac0v0/xuyu-plugins/tree/main/plugins/jelly-theme",
       "downloadUrl": "https://xuyu.lxi.be/dist/jelly-theme-1.0.0.xuyu-plugin",
-      "sha256": "2be6954ccd3523638d91763a45d641be295e9fdd4e872ec07031a9e2ce789f04",
+      "sha256": "f20372ed6aacb9d6503ee03644d09b908543922b3a662f69ca272342009afba4",
       "size": 129685,
       "image": "https://xuyu.lxi.be/previews/jelly-theme.jpg",
       "preview": {
@@ -111,7 +111,7 @@
       "description": "蓝紫极光上的磨砂玻璃质感，轻盈透光，流光掠影。",
       "homepage": "https://github.com/yac0v0/xuyu-plugins/tree/main/plugins/liquid-glass-theme",
       "downloadUrl": "https://xuyu.lxi.be/dist/liquid-glass-theme-1.0.0.xuyu-plugin",
-      "sha256": "b6d0a48e8eb0c249643f990d8fdbb1bf1d58bd2a97e962a3254d15db479a3c73",
+      "sha256": "ee3d844c7d7bb4d2b4bd7d36757fbe753d62a55d5030d92f6b056eb7cd04a6a3",
       "size": 99480,
       "image": "https://xuyu.lxi.be/previews/liquid-glass-theme.jpg",
       "preview": {
@@ -155,7 +155,7 @@
       "description": "暖米色纸张与墨色文字，安静克制的阅读感。",
       "homepage": "https://github.com/yac0v0/xuyu-plugins/tree/main/plugins/paper-minimal-theme",
       "downloadUrl": "https://xuyu.lxi.be/dist/paper-minimal-theme-1.0.0.xuyu-plugin",
-      "sha256": "733491549499e5d4301388a2959568a2e7c43ce625ec4edf2afdeab86f0941ca",
+      "sha256": "ef63f30384ccf0ed6f8b08000bdac9b247a965bab948b3deddb16e096340bf9c",
       "size": 121733,
       "image": "https://xuyu.lxi.be/previews/paper-minimal-theme.jpg",
       "preview": {
@@ -199,7 +199,7 @@
       "description": "絮蓝柔光：雾蓝渐变聊天背景、大圆角气泡、可调布局与按钮，内置 10 项可视化参数，插件作者改包即可换风格。",
       "homepage": "",
       "downloadUrl": "https://xuyu.lxi.be/dist/soft-glow-theme-1.0.1.xuyu-plugin",
-      "sha256": "dda5a978fe251c96b7d69a22f647a6c63e194b80fdbcf8c8bdcf0396c29f8b4c",
+      "sha256": "fa3c1d3abb3d660da722df813281ea393d99f3c273da2f8ec3d57ce8a21f4a41",
       "size": 110163,
       "image": "https://xuyu.lxi.be/previews/soft-glow-theme.jpg",
       "preview": {
@@ -250,7 +250,7 @@
       "description": "深夜星空配色：深蓝底、靛紫主色，适合夜里聊天。",
       "homepage": "https://github.com/yac0v0/xuyu-plugins/tree/main/plugins/starry-night-theme",
       "downloadUrl": "https://xuyu.lxi.be/dist/starry-night-theme-1.0.0.xuyu-plugin",
-      "sha256": "06b8e293ea0521296b878a7d684fe5efdea22a585355f77e400ae11dcd5856e6",
+      "sha256": "a8180c786abe0f7d6685afbc03044d08faaa333f103d2917fa8062ef4f648351",
       "size": 1524,
       "image": "https://xuyu.lxi.be/previews/starry-night-theme.jpg",
       "preview": {
@@ -288,7 +288,7 @@
       "description": "暖橙晨光配色，柔和圆角气泡，更松弛的行距。",
       "homepage": "",
       "downloadUrl": "https://xuyu.lxi.be/dist/sunrise-theme-1.0.0.xuyu-plugin",
-      "sha256": "73cb43f62b894cd97e1b5f8c6947740bf3ed24510d96b75adbeb394eca9d7dd5",
+      "sha256": "bf040972df00e17cf60e5a86f9b6ab38d09d17a23a09d93bb47bfb04940128e7",
       "size": 1455,
       "image": "https://xuyu.lxi.be/previews/sunrise-theme.jpg",
       "preview": {
