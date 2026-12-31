@@ -297,6 +297,12 @@ foreach ($dir in Get-ChildItem -LiteralPath $pluginsDir -Directory | Sort-Object
         homepage    = [string]$m.homepage
         downloadUrl = "$RepoRawBase/dist/$id-$($m.version).xuyu-plugin"
     }
+    # 完整性：sha256 + size，客户端下载后校验，防镜像/传输篡改
+    $packPath = Join-Path $distDir "$id-$($m.version).xuyu-plugin"
+    if (Test-Path -LiteralPath $packPath) {
+        $entry.sha256 = (Get-FileHash -LiteralPath $packPath -Algorithm SHA256).Hash.ToLowerInvariant()
+        $entry.size = (Get-Item -LiteralPath $packPath).Length
+    }
     # 预览图（previews/<id>.jpg|png|webp）自动写进 registry 的 image 字段，
     # 客户端插件卡片 / 详情弹窗和 market.html 都用它做封面
     foreach ($ext in @('jpg', 'png', 'webp')) {
